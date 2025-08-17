@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "322892676751",
+    "firebase_url": "https://skripsi-3ca4f-default-rtdb.firebaseio.com",
+    "project_id": "skripsi-3ca4f",
+    "storage_bucket": "skripsi-3ca4f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:322892676751:android:9276e93168328e7cba3afa",
+        "android_client_info": {
+          "package_name": "com.example.fitlook"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCtv1hf4BRTB--pppFYDXTTWRdOE2b170A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

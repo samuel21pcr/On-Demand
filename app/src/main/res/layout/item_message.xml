@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="8dp">
+
+    <!-- Pesan dari lawan bicara (kiri) -->
+    <TextView
+        android:id="@+id/textMessageLeft"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_message_left"
+        android:padding="10dp"
+        android:textColor="#000000"
+        android:layout_alignParentStart="true"
+        android:visibility="gone"
+        android:maxWidth="250dp"
+        android:text=""/>
+
+    <!-- Pesan dari user sendiri (kanan) -->
+    <TextView
+        android:id="@+id/textMessageRight"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_message_right"
+        android:padding="10dp"
+        android:textColor="#ffffff"
+        android:layout_alignParentEnd="true"
+        android:visibility="gone"
+        android:maxWidth="250dp"
+        android:text=""/>
+</RelativeLayout>
